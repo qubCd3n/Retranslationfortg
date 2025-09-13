@@ -63,3 +63,8 @@ Thumbs.db
 bot_stats.json
 *.db
 *.sqlite
+
+# Temporary files created during development
+push.bat
+h
+tatus*
